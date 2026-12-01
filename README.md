@@ -12,11 +12,10 @@ day, in the open.
 - **MS RAG Studio** - a retrieval playground with Basic, Multimodal, Agentic
   and structure-aware (STAIR) modes over documents and drawings, with cited
   answers. Live demo and case study in the repo.
-- **Suno Kahani** - Urdu animated story videos for kids, built with an
-  HTML-to-video pipeline (HyperFrames), narration and scene-matched visuals.
+- **MS Silent Desk** - a bot-free meeting notetaker and live copilot for Mac
+  and Windows: local transcription, summaries and action items.
 - **Mufeed-e-Aam Dawakhana** - website and daily herbal blog for a Unani
   clinic network in Pakistan (dawakhanaa.pk).
-- **AURUM** - a gold-trading strategy research and monitoring dashboard.
 
 ## How this log works
 
